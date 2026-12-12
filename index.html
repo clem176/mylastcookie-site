@@ -26,17 +26,28 @@
   section { margin-bottom:40px; }
   footer { padding-top:24px; padding-bottom:40px; color:var(--muted); font-size:14px; border-top:1px solid #e6e0d5; }
   @media (max-width:520px) { .app { flex-direction:column; text-align:center; } }
+
+  nav { margin-left:auto; display:flex; gap:20px; font-size:15px; }
+  nav a, footer a { color:var(--teal); text-decoration:none; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin:8px 0 48px; }
+  .card { background:#fff; border-radius:16px; padding:20px; box-shadow:0 4px 18px rgba(31,42,48,.06); }
+  .card h4 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .doc h2 { font-size:22px; margin:32px 0 8px; }
+  .doc p, .doc li { color:#33424a; }
+  footer a { margin-right:16px; }
 </style>
 </head>
 <body>
-<header><div class="logo">Last Cookie<span>.</span></div></header>
+<header><a href="/" class="logo" style="color:inherit;text-decoration:none">Last Cookie<span>.</span></a>
+<nav><a href="/#stillnote">StillNote</a><a href="/support.html">Support</a><a href="/#contact">Contact</a></nav></header>
 <main>
   <div class="hero">
     <h1>Small apps that make everyday work a little easier.</h1>
-    <p class="lead">Last Cookie LLC is an independent app studio. We build simple, thoughtful tools for work, school and life.</p>
+    <p class="lead">Last Cookie LLC is an independent software company. We design and build simple, thoughtful apps for work, school and everyday life.</p>
   </div>
 
-  <div class="app">
+  <div class="app" id="stillnote">
     <img src="stillnote-icon.png" alt="StillNote app icon">
     <div>
       <span class="badge">Coming soon to iPhone and iPad</span>
@@ -46,10 +57,28 @@
   </div>
 
   <section>
-    <h3>About us</h3>
-    <p>At Last Cookie, we care about apps that are calm, fast and respectful of your data.</p>
+    <h3>What StillNote does</h3>
+    <div class="grid">
+      <div class="card"><h4>📷 Slides to notes</h4><p>Take a photo during a meeting, class or conference. StillNote reads the slide and adds the text, tables and diagrams to your note.</p></div>
+      <div class="card"><h4>✏️ Write and draw</h4><p>Type on lined paper, or write with your finger or Apple Pencil and turn handwriting into text.</p></div>
+      <div class="card"><h4>🧠 Smart summaries</h4><p>Get a short summary with key points and action items, and an automatic title for every note.</p></div>
+      <div class="card"><h4>👥 Share and collaborate</h4><p>Share a note with others to edit, view or comment together, with changes showing up live.</p></div>
+      <div class="card"><h4>📚 Notebooks</h4><p>Organize notes into notebooks, search everything, and sync across your devices.</p></div>
+      <div class="card"><h4>📄 Export</h4><p>Export any note as a PDF or Word document to send or print.</p></div>
+    </div>
   </section>
+
+  <section>
+    <h3>About us</h3>
+    <p>Last Cookie LLC builds focused, easy-to-use apps. We care about software that is calm, fast and respectful of your data. StillNote is our first app and is currently in private testing ahead of its App Store release.</p>
+  </section>
+
+  <section id="contact">
+    <h3>Contact</h3>
+    <p>Questions, partnerships or press: email us at <a href="mailto:hello@mylastcookie.com">hello@mylastcookie.com</a>. We usually reply within two business days.</p>
+  </section>
+
 </main>
-<footer>© 2026 Last Cookie LLC. All rights reserved.</footer>
+<footer><a href="/privacy.html">Privacy Policy</a><a href="/support.html">Support</a><a href="mailto:hello@mylastcookie.com">hello@mylastcookie.com</a><br>© 2026 Last Cookie LLC. All rights reserved.</footer>
 </body>
 </html>
